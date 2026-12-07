@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wa-app">
+    <!-- Chat Header -->
+    <header class="wa-header">
+      <div class="wa-header-left">
+        <div class="wa-avatar-ring" aria-hidden="true">TA</div>
+        <div>
+          <div class="wa-contact-name">Travel Assistant</div>
+          <div class="wa-contact-status">Supervisor · Flight Agent · Hotel Agent</div>
+        </div>
+      </div>
+      <div class="wa-header-right">
+        <span class="wa-pill-indicator">Multi-Agent</span>
+      </div>
+    </header>
+
+    <!-- Chat Stream -->
+    <main id="chatStream" class="wa-chat-stream">
+      <div class="wa-date-divider">
+        <span>TODAY</span>
+      </div>
+
+      <!-- Test Request Quick Chips -->
+      <div class="wa-test-bar">
+        <button type="button" class="wa-chip primary" data-prompt="Plan a 3-day trip from Bangalore to Goa on 15 Jan 2027 (morning flight) for 2 guests with hotels in Panjim (15 Jan), Calangute (16 Jan), and Miramar Beach (17 Jan), 1 night each. Budget ₹15,000.">
+          1. Goa Trip (Fits Budget ₹15k)
+        </button>
+        <button type="button" class="wa-chip" data-prompt="Plan a 3-day trip from Bangalore to Goa on 15 Jan 2027 (morning flight) for 2 guests with hotels in Panjim (15 Jan), Calangute (16 Jan), and Miramar Beach (17 Jan), 1 night each. Budget ₹12,000.">
+          2. Same Trip · ₹12k Budget (Retry)
+        </button>
+        <button type="button" class="wa-chip" data-prompt="Book a flight to Goa on 15 Jan.">
+          3. Flight Only (15 Jan)
+        </button>
+      </div>
+
+      <!-- Dynamic Conversation Bubbles Appear Here -->
+      <div id="messagesList" class="wa-messages-list"></div>
+    </main>
+
+    <!-- Bottom Composer -->
+    <footer class="wa-composer-wrap">
+      <form id="chatForm" class="wa-composer">
+        <input
+          type="text"
+          id="chatInput"
+          required
+          placeholder="Ask a travel question..."
+          autocomplete="off"
+        />
+        <button type="submit" id="sendBtn" class="wa-send-btn" aria-label="Send message">➤</button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

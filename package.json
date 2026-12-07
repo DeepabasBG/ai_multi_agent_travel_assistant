@@ -1,0 +1,17 @@
+{
+  "name": "ai_multi_agent_cohere_node",
+  "version": "1.0.0",
+  "description": "Travel Planner Assistant with Supervisor Agent, Flight Agent, and Hotel Agent using Cohere LLM, Express, SSE, and Nodemailer",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cohere-ai": "^7.14.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "nodemailer": "^6.9.16"
+  }
+}
